@@ -1,0 +1,9 @@
+PySide6>=6.6
+PyOpenGL>=3.1.7
+numpy>=1.26
+trimesh>=4.0
+manifold3d>=2.4
+Pillow>=10.0
+scipy>=1.11
+imageio>=2.30
+imageio-ffmpeg>=0.4
